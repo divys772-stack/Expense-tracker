@@ -119,5 +119,5 @@ expense-tracker/
 
 ## Author
 
-**Your Name**
-GitHub: [@YOUR-USERNAME](https://github.com/divys772-stack)
+**Divy Soni**  
+GitHub: [@divys772-stack](https://github.com/divys772-stack)
